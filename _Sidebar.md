@@ -1,5 +1,6 @@
 ### 🔖 Rule
 - [Git & GitHub](https://github.com/BoongHota/BoongHota/wiki/Git-&-Github)
+- [SQL Statements](https://github.com/BoongHota/BoongHota/wiki/SQL-Statements)
 
 ### 📓 Reference
 - [Git 뉴비를 위한 기초 사용법](https://evan-moon.github.io/2019/07/25/git-tutorial/)
