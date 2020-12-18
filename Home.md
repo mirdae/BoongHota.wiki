@@ -4,7 +4,7 @@
 ### 멤버
 - [👸옹두](https://github.com/EunJuOh33)
 - [🧕도라희](https://github.com/dohye1)
-- [ㅍ봉쥬르](https://github.com/jungcome7)
+- [👦봉쥬르](https://github.com/jungcome7)
 
 ### 목표
 - 👸옹두 :
