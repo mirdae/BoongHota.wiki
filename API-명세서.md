@@ -1,8 +1,6 @@
 # SNACK
-***
 
 ## Snack 데이터 생성
-***
 
 ```
 POST /api/snack
@@ -31,7 +29,6 @@ json { "result" : false, "message" : "데이터 생성에 실패했습니다" }
 ```
 
 ## 모든 Snack 데이터 조회
-***
 ```
 GET /api/snack
 ```
@@ -53,7 +50,6 @@ json { "result" : false, "message" : "데이터를 얻어오지 못했습니다.
 ```
 
 ## 선택된 Snack 데이터 조회
-***
 ```
 GET /api/snack/:foodType
 ```
