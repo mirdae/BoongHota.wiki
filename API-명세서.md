@@ -4,7 +4,10 @@
 ## 생성
 ***
 
-`POST /api/snack`
+```
+POST /api/snack
+```
+
 - Request
 ```
 {
@@ -14,4 +17,11 @@
 "location":"대구 중구 동성로",
 "time":["09:00", "21:00"]
 }
+```
+
+- Response
+```
+SUCCESS
+status 201
+json { "result" : true, "allSnacks" : "allSnacks" }
 ```
