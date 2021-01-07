@@ -5,7 +5,7 @@
 #### AWS를 쓰려면 AWS 계정을 만들어야 하는데 회원가입 과정은 생략하겠다. 일단 시도해보고 잘 안되면 인터넷에 가이드를 참고하자.
 
 
-#### - 회원가입을 끝내고 로그인을 하면 AWS Management Console을 볼 수 있는데, 여러가지 서비스 중 우린 Build using virtual servers with lightsail을 사용하겠다. 
+#### - 회원가입을 끝내고 로그인을 하면 AWS Management Console을 볼 수 있는데, 여러가지 서비스 중 우린 Build using virtual servers with lightsail로 배포를 하겠다. 
 #### - lightsail을 이용하면 간단하게 노드 서비스를 배포할 수 있다. 
 #### - 실무에선 EC2를 많이 쓰는데 설정이 복잡하므로(귀찮으므로).. 다음 기회에 해보기로 한다.
 
