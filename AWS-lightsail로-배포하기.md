@@ -50,50 +50,48 @@
 <br />
 <br />
 
-### 우선 node 버전 업그레이드를 해주자. lightsail이 제공하는 node버전은 12.18.3이다. 우리의 개발환경에서의 노드 버전과 맞춰주자. 노드 버전업 방법은 ![여기](https://darrengwon.tistory.com/214)를 참고하자. 매우 간단하다.
-<br />
-<br />
+### 우선 node 버전 업그레이드를 해주자. lightsail이 제공하는 node버전은 12.18.3이다. 우리의 개발환경에서의 노드 버전과 맞춰주자. 노드 버전업 방법은 [여기](https://darrengwon.tistory.com/214)를 참고하자.
 <br />
 <br />
 
-### 그리고 lightsail 노드 서버는 기본 세팅으로 bitnami 서버를 제공해주는데, 우리는 우리가 만든 서버를 사용할 것이므로 bitnami는 스톱시켜준다.
+### lightsail 노드 서버는 기본 세팅으로 bitnami 서버를 제공해주는데, 우리는 우리가 만든 서버를 사용할 것이므로 bitnami는 스톱시켜준다.
 
-접속한 SSH에서
-`cd /opt/bitnami`  
-`sudo ./ctlscript.sh stop apache`
+### 접속한 SSH에서
+`cd /opt/bitnami`    
+`sudo ./ctlscript.sh stop apache`  
 <br />
 <br />
 <br />
 <br />
 
 ### 이제 우리의 깃헙 리포지토리에 있는 소스코드를 서버 컴퓨터에 내려받자.
-`cd ~`
-`git clone https://github.com/BoongHota/BoongHota.git`
-`cd BoongHota`
+`cd ~`  
+`git clone https://github.com/BoongHota/BoongHota.git`  
+`cd BoongHota`  
 <br />
 <br />
 <br />
 <br />
 
 ### 프로젝트 패키지도 설치해주자.
-`cd client`
-`npm i`
-`cd ../server`
-`npm i`
+`cd client`  
+`npm i`  
+`cd ../server`  
+`npm i`  
 <br />
 <br />
 <br />
 <br />
 
-### 실수로 올린 .env 덕분에 .env 파일을 따로 생성해줄 필요가 없다! 하지만 .env파일은 .gitignore에 등록해서 외부에 공개되지 않도록 항상 조심도록하자. .env파일을 생성하려면 vim을 사용해야 한다. vim 사용법은 자주 쓰이는 몇 가지만 알아두면 매우 유용하다.
+### 실수로 푸쉬해둔 덕분에 .env 파일을 따로 생성해줄 필요가 없다. 하지만 .env파일은 .gitignore에 등록해서 외부에 공개되지 않도록 항상 조심도록하자. .env파일을 생성하려면 vim을 사용해야 한다. vim 사용법은 자주 쓰이는 몇 가지만 알아두면 매우 유용하다.
 <br />
 <br />
 <br />
 <br />
 
 ### 이제 package.json에 미리 등록해둔 배포 script를 입력하면 서버가 실행된다. 
-`cd server`
-`npm build`
+`cd server`  
+`npm build`  
 
 ![image](https://user-images.githubusercontent.com/34447105/103927568-e6bebb80-515d-11eb-8715-ea8dc67feffd.png)
 <br />
