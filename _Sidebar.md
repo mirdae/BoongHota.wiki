@@ -2,7 +2,7 @@
 - [Git Convention](https://github.com/BoongHota/BoongHota/wiki/Git-&-Github)
 - [SQL Statements](https://github.com/BoongHota/BoongHota/wiki/SQL-Statements)
 - [API 명세서](https://github.com/BoongHota/BoongHotaClient/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
-- [AWS lightsail로 배포하기]()
+- [AWS lightsail로 배포하기](https://github.com/BoongHota/BoongHota/wiki/AWS-lightsail%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
 
 ### 📓 Reference
 **Git**
