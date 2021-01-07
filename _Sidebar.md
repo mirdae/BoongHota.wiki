@@ -1,7 +1,9 @@
-### 🔖 Rule
-- [Git & GitHub](https://github.com/BoongHota/BoongHota/wiki/Git-&-Github)
+### 🔖 
+- [Git Convention](https://github.com/BoongHota/BoongHota/wiki/Git-&-Github)
 - [SQL Statements](https://github.com/BoongHota/BoongHota/wiki/SQL-Statements)
 - [API 명세서](https://github.com/BoongHota/BoongHotaClient/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [AWS lightsale로 배포하기]()
+
 ### 📓 Reference
 **Git**
 - [Git 뉴비를 위한 기초 사용법](https://evan-moon.github.io/2019/07/25/git-tutorial/)
