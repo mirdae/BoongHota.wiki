@@ -3,6 +3,7 @@
 - [SQL Statements](https://github.com/BoongHota/BoongHota/wiki/SQL-Statements)
 - [API 명세서](https://github.com/BoongHota/BoongHotaClient/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [AWS lightsail로 배포하기](https://github.com/BoongHota/BoongHota/wiki/AWS-lightsail%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
+- [어려웠던 점](https://github.com/BoongHota/BoongHota/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89%EC%8B%9C-%EC%96%B4%EB%A0%A4%EC%9B%A0%EB%8D%98-%EC%A0%90)
 
 ### 📓 Reference
 **Git**
